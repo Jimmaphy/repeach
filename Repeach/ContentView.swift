@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  Repeach
-//
-//  Created by Wesley van Schaijk on 03/12/2026.
-//
-
 import SwiftUI
 
 struct ContentView: View {
